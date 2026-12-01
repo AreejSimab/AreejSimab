@@ -38,6 +38,7 @@ My main focus is **data science and data analytics**: cleaning and exploring dat
 I learn best by building practical things, and I care about results that are clear, honest and easy to explain.
 
 - 🎓 **Studying:** BSc (Hons) Computer Science
+- 💼 **Experience:** two internships completed: Data Science at Arch Technologies and Data Analytics at Progree
 - 📊 **Main focus:** data analytics, visualisation and machine learning
 - 💻 **Also enjoy:** building applications and websites
 - ☁️ **Exploring:** Advanced Machine Learning
@@ -49,8 +50,8 @@ I learn best by building practical things, and I care about results that are cle
 ## 💡 What I Do
 
 - **Data analysis & visualisation:** turning raw data into clear charts and findings that people can act on
-- **Machine learning:** building and evaluating predictive models in Python, from classification to regression
-- **Dashboards & business intelligence:** presenting sales and performance data in interactive Power BI dashboards
+- **Machine learning:** building and evaluating models in Python, from classification and regression to clustering and recommender systems
+- **Dashboards & business intelligence:** presenting sales and performance data in interactive Power BI dashboards, including RFM customer segmentation
 - **Data preparation:** cleaning, checking and structuring messy data so the analysis can be trusted
 - **Software & web development:** building practical applications and websites
 
@@ -97,7 +98,9 @@ I learn best by building practical things, and I care about results that are cle
 <b>Jump to a category:</b><br/>
 <a href="#-data-science--machine-learning"><img src="https://img.shields.io/badge/🧠_Data_Science_%26_ML-6C63FF?style=for-the-badge" alt="Data Science and ML"/></a>
 <a href="#-data-analytics--business-intelligence"><img src="https://img.shields.io/badge/📊_Analytics_%26_BI-00C9A7?style=for-the-badge" alt="Analytics and BI"/></a>
+<!-- HIDDEN until a repository exists:
 <a href="#-software--web-development"><img src="https://img.shields.io/badge/💻_Software_%26_Web-F5A623?style=for-the-badge" alt="Software and Web"/></a>
+-->
 
 <sub>👆 Click a card to open the repository &nbsp;•&nbsp; 👇 Click "Details" on a project to expand it</sub>
 
@@ -118,6 +121,18 @@ I learn best by building practical things, and I care about results that are cle
 <td align="center" width="50%">
 <a href="https://github.com/AreejSimab/stock-price-prediction">
   <img src="assets/Projects/stock-prediction.svg" width="400" alt="Apple Stock Price Prediction - time-based split, open the repository"/>
+</a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/AreejSimab/customer-segmentation-kmeans">
+  <img src="assets/Projects/customer-segmentation-kmeans.svg" width="400" alt="Customer Segmentation with K-Means - five segments, open the repository"/>
+</a>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/AreejSimab/movie-rating-prediction-collaborative-filtering">
+  <img src="assets/Projects/movie-rating-prediction.svg" width="400" alt="Movie Rating Prediction with Collaborative Filtering - open the repository"/>
 </a>
 </td>
 </tr>
@@ -160,19 +175,87 @@ Predicts the next day's closing price for Apple stock. The data is split by time
  
 </details>
 
+<details>
+<summary><b>🛍️ Customer Segmentation with K-Means</b> &nbsp;·&nbsp; <code>5 segments, silhouette 0.55</code> &nbsp;·&nbsp; <i>click for details</i></summary>
+<br/>
+Groups 200 mall customers by annual income and spending score, with no answer column to learn from. The number of clusters is chosen with the elbow method and silhouette score, and each segment gets a name and a suggested marketing action.
+ 
+| | |
+|---|---|
+| **Type** | Clustering (unsupervised learning) |
+| **Result** | Five well-separated segments, silhouette score 0.5547 |
+| **Method** | Feature scaling, K-Means, elbow method, cluster profiling |
+ 
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
+<br/><br/>
+<a href="https://github.com/AreejSimab/customer-segmentation-kmeans"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View repository"/></a>
+ 
+</details>
+<details>
+<summary><b>🎬 Movie Rating Prediction</b> &nbsp;·&nbsp; <code>RMSE 0.88</code> &nbsp;·&nbsp; <i>click for details</i></summary>
+<br/>
+A recommender that predicts the rating a user would give a movie, using users with similar taste (user-based collaborative filtering) on 100K MovieLens ratings. It is tested on ratings the model never saw and compared with four simple baselines.
+ 
+| | |
+|---|---|
+| **Type** | Recommender system (collaborative filtering) |
+| **Result** | RMSE 0.8816, 15.9% better than the average-rating baseline |
+| **Method** | User-movie table, cosine similarity, baselines, top-5 recommendations |
+ 
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
+<br/><br/>
+<a href="https://github.com/AreejSimab/movie-rating-prediction-collaborative-filtering"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View repository"/></a>
+ 
+</details>
+
 ### 📊 Data Analytics & Business Intelligence
 
 <div align="center">
 <table>
 <tr>
 <td align="center" width="50%">
-<!-- When the repo is uploaded, wrap the image: <a href="https://github.com/AreejSimab/YOUR-REPO"><img .../></a> -->
-<img src="assets/Projects/retail-dashboard.svg" width="400" alt="Retail Analytics Dashboard - Power BI project, repository coming soon"/>
+<a href="https://github.com/AreejSimab/customer-segmentation-dashboard">
+  <img src="assets/Projects/customer-segmentation-dashboard.svg" width="400" alt="Customer Segmentation and Behavioral Trends Dashboard - RFM analysis and Power BI, open the repository"/>
+</a>
 </td>
 </tr>
 </table>
 </div>
 
+<details>
+<summary><b>🧩 Customer Segmentation &amp; Behavioral Trends Dashboard</b> &nbsp;·&nbsp; <code>RFM + Power BI</code> &nbsp;·&nbsp; <i>click for details</i></summary>
+<br/>
+RFM (Recency, Frequency, Monetary) analysis of a year of online retail transactions, grouping 4,338 customers into six behavioural segments and presenting them in an interactive Power BI dashboard with cohort retention and a sales map.
+ 
+| | |
+|---|---|
+| **Type** | Customer analytics and business intelligence |
+| **Data** | 541,909 transaction rows cleaned to 392,692 |
+| **Output** | Six RFM segments, cohort retention heatmap, interactive Power BI dashboard |
+ 
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+<br/><br/>
+<a href="https://github.com/AreejSimab/customer-segmentation-dashboard"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View repository"/></a>
+ 
+</details>
+
+<!--
+HIDDEN PROJECTS (not shown on the profile until each repository exists)
+To show one again: upload the repo, copy its block out of this comment into the right section
+above, wrap the card image in <a href="https://github.com/AreejSimab/YOUR-REPO">...</a>, and delete it here.
+
+---- Retail Analytics Dashboard (card cell for the Analytics table) ----
+<td align="center" width="50%">
+<img src="assets/Projects/retail-dashboard.svg" width="400" alt="Retail Analytics Dashboard - Power BI project, repository coming soon"/>
+</td>
+
+---- Retail Analytics Dashboard (details block) ----
 <details>
 <summary><b>🛒 Retail Analytics Dashboard</b> &nbsp;·&nbsp; <i>click for details</i></summary>
 <br/>
@@ -181,22 +264,19 @@ A Power BI dashboard that presents sales and inventory data in one place, so the
 
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
 
-<!-- When ready, add a screenshot: <img src="assets/Projects/retail-dashboard.png" width="100%" alt="Retail dashboard preview"/> -->
-<!-- And a link: <a href="https://github.com/AreejSimab/YOUR-REPO">View Repository</a> -->
 
 </details>
 
+---- Software & Web Development section ----
 ### 💻 Software & Web Development
 
 <div align="center">
 <table>
 <tr>
 <td align="center" width="50%">
-<!-- When the repo is uploaded, wrap the image: <a href="https://github.com/AreejSimab/YOUR-REPO"><img .../></a> -->
 <img src="assets/Projects/car-racing.svg" width="400" alt="Car Racing Event Management System - desktop app, repository coming soon"/>
 </td>
 <td align="center" width="50%">
-<!-- When the repo is uploaded, wrap the image: <a href="https://github.com/AreejSimab/YOUR-REPO"><img .../></a> -->
 <img src="assets/Projects/abc-supermarket.svg" width="400" alt="ABC Supermarket Website - HTML, CSS and JavaScript, repository coming soon"/>
 </td>
 </tr>
@@ -209,7 +289,6 @@ A Power BI dashboard that presents sales and inventory data in one place, so the
 
 A desktop application for managing race events and their participants.
 
-<!-- Add the tech badges you used, e.g. <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> -->
 
 </details>
 
@@ -224,6 +303,7 @@ A front-end e-commerce website for a supermarket, built with HTML, CSS and JavaS
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 
 </details>
+-->
 
 <!--
 HOW TO ADD A NEW PROJECT CARD
@@ -245,6 +325,9 @@ HOW TO ADD A NEW PROJECT CARD
 
 - [x] Data cleaning, exploration and visualisation
 - [x] Classification and regression models in Python
+- [x] Clustering and recommender systems (K-Means, collaborative filtering)
+- [x] RFM customer segmentation and Power BI dashboards
+- [x] Two internships: Data Science and Data Analytics
 - [x] Business dashboards in Power BI
 - [x] Desktop and web application development
 - [x] Hands-on cloud labs
